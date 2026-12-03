@@ -9,7 +9,7 @@ import sys
 import tempfile
 import xml.etree.ElementTree as ElementTree
 
-import spack.util.tty as tty
+from spack.package import tty
 from spack.util.filesystem import (
     HeaderList,
     LibraryList,
